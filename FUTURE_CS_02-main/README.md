@@ -11,7 +11,7 @@ The task involves using Splunk to investigate failed login attempts from sample 
 ```/README.md``` → Project overview<br>
 
 ## 📬 Author
-**Rishav Raj** – Cyber Security Intern @ Future Interns
+**Chetan** – Cyber Security Intern @ Future Interns
 
 ---
 👉 Star ⭐ this repository if you found it helpful!
